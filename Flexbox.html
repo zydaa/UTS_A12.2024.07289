@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JerseyZone - Toko Jersey Bola</title>
+  <link rel="stylesheet" href="style4.css">
+  <script type="text/JavaScript" src="JS/Atur1.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>⚽ JerseyZone</h1>
+    <p class="subtitle">Tempatnya Jersey Bola Original dan Keren!</p>
+    <nav class="navbar">
+      <ul>
+        <li><a href="Flexbox.html">Beranda</a></li>
+        <li><a href="Gallery.html">Galeri</a></li>
+        <li><a href="Form.html">Pesan</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="Promo.html">Promo</a></li>
+      </ul>
+      <button id="mode-toggle" onclick="toggleMode()">🌓 Ganti Mode</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section class="catalog">
+      <h2>Koleksi Jersey Terbaru</h2>
+      <div class="flex-container">
+        <div class="card">
+          <img src="gambar/Baju 1.png" alt="Jersey Barcelona home 24/25">
+          <h3>Barcelona home 2025/26</h3>
+          <p>Jersey home terbaru dengan desain garis biru-merah klasik dan bahan ringan.</p>
+          <p class="price">Rp 800.000</p>
+          
+          <div class="card-actions">
+              <a href="Form.html?product=Barcelona home 24/25" class="btn-beli">Beli Sekarang</a>
+          </div>
+          
+        </div>
+        
+        <div class="card">
+          <img src="gambar/Baju 2.png" alt="Jersey Real Madrid home 24/25">
+          <h3>Real Madrid home 24/25</h3>
+          <p>Desain putih elegan dengan list hitam, cocok buat koleksi dan nonton bareng.</p>
+          <p class="price">Rp 900.000</p>
+          
+          <div class="card-actions">
+             <a href="Form.html?product=Real Madrid home 24/25" class="btn-beli">Beli Sekarang</a>
+          </div>
+          
+        </div>
+        <div class="card">
+          <img src="gambar/Baju 3.png" alt="Jersey Arsenal home 24/25">
+          <h3>Arsenal home 24/25</h3>
+          <p>Desain merah dengan paduan putih di lengan membuat elegan.</p>
+          <p class="price">Rp 650.000</p>
+          
+          <div class="card-actions">
+              <a href="Form.html?product=Arsenal home 24/25">Beli Sekarang</a>
+          </div>
+          
+        </div>
+        <div class="card">
+          <img src="gambar/Baju 4.png" alt="Jersey PSG home 24/25">
+          <h3>PSG home 24/25</h3>
+          <p>Tampilan Biru tua disertai merah mewah yang sangat fashionable.</p>
+          <p class="price">Rp 750.000</p>
+          
+          <div class="card-actions">
+              <a href="Form.html?product=PSG home 24/25">Beli Sekarang</a>
+          </div>
+          
+        </div>
+        </div>
+    </section>
+  </main>
+
+  
+
+  <footer class="site-footer">
+    <p> Designed by Zyda Azka Hafiyan A12.2024.07289
+      <span id="clock"></span>
+    </p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>

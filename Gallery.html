@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Jersey - JerseyZone</title>
+  <link rel="stylesheet" href="style4.css">
+  <script type="text/JavaScript" src="JS/Atur1.js"></script>
+  <style>
+    /* === GALERI JERSEY FINAL === */
+    .gallery {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      background: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    /* --- Gambar utama dengan frame elegan --- */
+    .main-img {
+      width: 85%;
+      max-width: 450px;
+      height: auto;
+      border-radius: 18px;
+      margin-bottom: 30px;
+      background: linear-gradient(135deg, #eef2ff, #e0e7ff);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+      padding: 15px;
+      transition: transform 0.4s, opacity 0.4s, box-shadow 0.4s;
+    }
+
+    .main-img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    }
+
+    .main-img.fading {
+      opacity: 0.5;
+      transform: scale(0.97);
+    }
+
+    /* --- Thumbnail Container --- */
+    .thumbs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    /* --- Kotak Card Thumbnail --- */
+    .thumb {
+      background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+      padding: 10px;
+      border-radius: 14px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .thumb:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .thumb img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      opacity: 0.85;
+      transition: 0.3s;
+    }
+
+    .thumb img:hover,
+    .thumb img.active {
+      opacity: 1;
+      transform: scale(1.05);
+      border: 2px solid var(--primary);
+    }
+
+    /* === DARK MODE === */
+    body.dark-mode .gallery {
+      background: #1e1e1e;
+      box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+    }
+
+    body.dark-mode .main-img {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      box-shadow: 0 6px 16px rgba(255, 255, 255, 0.06);
+    }
+
+    body.dark-mode .thumb {
+      background: linear-gradient(135deg, #2d2d2d, #3a3a3a);
+      box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+    }
+
+    body.dark-mode .thumb:hover {
+      box-shadow: 0 8px 18px rgba(255, 255, 255, 0.1);
+    }
+
+    /* Responsif */
+    @media (max-width: 600px) {
+      .main-img {
+        width: 100%;
+      }
+      .thumb img {
+        width: 90px;
+        height: 90px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Galeri Jersey</h1>
+    <nav class="navbar">
+      <ul>
+        <li><a href="Flexbox.html">Beranda</a></li>
+        <li><a href="Gallery.html" class="active">Galeri</a></li>
+        <li><a href="Form.html">Pesan</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="Promo.html">Promo</a></li>
+
+        
+      </ul>
+      <button id="mode-toggle" onclick="toggleMode()">🌓 Ganti Mode</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h2>Koleksi Jersey Unggulan</h2>
+    <div class="gallery">
+      <!-- Gambar utama -->
+      <img src="gambar/Baju 1.png" alt="Jersey Utama" class="main-img" id="main-img">
+
+      <!-- Thumbnail gallery -->
+      <div class="thumbs">
+        <div class="thumb"><img src="gambar/Baju 1.png" class="active" onclick="changeImage(this)"></div>
+        <div class="thumb"><img src="gambar/Baju 2.png" onclick="changeImage(this)"></div>
+        <div class="thumb"><img src="gambar/Baju 3.png" onclick="changeImage(this)"></div>
+        <div class="thumb"><img src="gambar/Baju 4.png" onclick="changeImage(this)"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed by Zyda Azka Hafiyan A12.2024.07289
+      <span id="clock"></span>
+    </p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    function changeImage(imgElement) {
+      const mainImg = document.getElementById("main-img");
+      const thumbs = document.querySelectorAll(".thumb img");
+
+      thumbs.forEach(t => t.classList.remove("active"));
+      mainImg.classList.add("fading");
+
+      setTimeout(() => {
+        mainImg.src = imgElement.src;
+        mainImg.classList.remove("fading");
+        imgElement.classList.add("active");
+      }, 300);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ - JerseyZone</title>
+  <link rel="stylesheet" href="style4.css">
+  <script type="text/JavaScript" src="JS/Atur1.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>FAQ - Pertanyaan Umum</h1>
+    <nav class="navbar">
+      <ul>
+        <li><a href="Flexbox.html">Beranda</a></li>
+        <li><a href="Gallery.html">Galeri</a></li>
+        <li><a href="Form.html">Pesan</a></li>
+        <li><a href="FAQ.html" class="active">FAQ</a></li>
+        <li><a href="Promo.html">Promo</a></li>
+      </ul>
+      <button id="mode-toggle" onclick="toggleMode()">🌓 Ganti Mode</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h2>Pertanyaan yang Sering Diajukan</h2>
+
+    <details>
+      <summary>Apakah semua jersey di sini original?</summary>
+      <p>Ya, semua produk kami dijamin 100% original dengan tag resmi klub.</p>
+    </details>
+
+    <details>
+      <summary>Apakah bisa COD (bayar di tempat)?</summary>
+      <p>Bisa! Kami melayani sistem COD untuk wilayah tertentu di Indonesia.</p>
+    </details>
+
+    <details>
+      <summary>Berapa lama pengiriman pesanan?</summary>
+      <p>Proses pengiriman biasanya 5-7 hari kerja tergantung lokasi pengiriman.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed by Zyda Azka Hafiyan A12.2024.07289
+    <span id="clock"></span>
+    </p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>

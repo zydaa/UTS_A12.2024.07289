@@ -1,0 +1,550 @@
+:root {
+  /* Skema Warna Modern */
+  --primary: #007bff;      /* Biru Cerah (Aksi) */
+  --secondary: #28a745;    /* Hijau (Sukses/Aman) */
+  --accent: #dc3545;       /* Merah (Peringatan/Aksi Lain) */
+  --light-bg: #f8f9fa;     /* Background sangat terang */
+  --dark-bg: #212529;      /* Background sangat gelap */
+  --card-bg: #ffffff;
+  --text-color: #343a40;   /* Teks gelap */
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif; 
+}
+html, body {
+  height: 100%;
+}
+body {
+  background: var(--light-bg);
+  color: var(--text-color);
+  transition: background 0.4s, color 0.4s; 
+  line-height: 1.6; 
+  display: flex; 
+  flex-direction: column;
+}
+
+/* --- Header & Navigasi --- */
+.site-header {
+  background: var(--dark-bg); 
+  color: white;
+  text-align: center;
+  padding: 20px 15px; 
+  box-shadow: 0 4px 10px var(--shadow-color);
+}
+
+.site-header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.site-header .subtitle {
+  display: none; 
+}
+
+.navbar {
+  margin-top: 15px;
+  margin-top: 15px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.navbar ul {
+  display: flex; 
+  gap: 14px;
+  list-style: none;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  background: transparent; 
+  border: 1px solid rgba(255, 255, 255, 0.3); 
+  padding: 8px 15px;
+  border-radius: 50px; 
+  transition: 0.3s;
+}
+
+.navbar a.active {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+#mode-toggle {
+  border: none;
+  background: var(--accent); 
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  padding: 8px 15px;
+  transition: 0.3s;
+}
+
+
+/* --- Konten Utama & Kartu Produk --- */
+#mode-toggle:hover {
+  background: #c82333; 
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--primary);
+  font-size: 1.8rem;
+  position: relative;
+}
+
+/* Garis bawah modern untuk H2 */
+h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--secondary);
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+
+/* Kartu Produk yang Modern */
+.flex-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border-radius: 15px; 
+  box-shadow: 0 6px 18px var(--shadow-color);
+  width: 300px; 
+  height: 420px;
+  text-align: center;
+  transition: 0.4s;
+  border: 1px solid #e9ecef; 
+  margin: 40px auto;
+}
+
+
+.card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  max-height: 200px; 
+  height: auto;
+  object-fit: contain; 
+  padding: 10px; 
+  margin-bottom: 0;
+}
+
+.card-content {
+    padding: 15px;
+    flex-grow: 1; 
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #6c757d;
+    margin-bottom: 15px;
+}
+
+.card .price {
+  font-size: 1.4rem;
+  margin-top: 10px;
+  color: var(--accent); 
+  font-weight: 700;
+}
+
+/* Tombol Aksi di Kartu */
+.card-actions {
+    margin-top: 15px;
+}
+
+.card-actions a {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card-actions a:hover {
+    background: #0056b3; 
+}
+
+
+/* --- Footer --- */
+.site-footer {
+  text-align: center;
+  background: var(--dark-bg);
+  color: #fff;
+  padding: 20px;
+  margin-top: 50px;
+  border-top-left-radius: 0; 
+  border-top-right-radius: 0;
+}
+
+/* --- DARK MODE  */
+body.dark-mode {
+  background: var(--dark-bg);
+  color: #f8f9fa;
+}
+
+/* Penyesuaian Dark Mode Toggle */
+body.dark-mode #mode-toggle {
+    background: #ffc107; 
+    color: var(--dark-bg);
+}
+
+body.dark-mode #mode-toggle:hover {
+    background: #e0a800; 
+}
+body.dark-mode .site-header,
+body.dark-mode .site-footer {
+  background: #000000; 
+  box-shadow: none;
+}
+body.dark-mode h2 {
+    color: var(--primary);
+}
+
+body.dark-mode .card {
+  background: #343a40;
+  color: #f8f9fa;
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.05);
+  border-color: #495057;
+}
+
+body.dark-mode .card h3 {
+  color: #adb5bd;
+}
+
+body.dark-mode .card p {
+    color: #ced4da;
+}
+
+body.dark-mode .card .price {
+  color: #ffc107; 
+}
+
+body.dark-mode form {
+  background: #343a40;
+  color: #f8f9fa;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode form input,
+body.dark-mode form select,
+body.dark-mode form textarea {
+    background: #495057;
+    border-color: #6c757d;
+    color: white;
+}
+
+body.dark-mode form input::placeholder,
+body.dark-mode form textarea::placeholder {
+    color: #ced4da;
+}
+
+/* === Styling Form Pemesanan  === */
+form {
+  
+    max-width: 500px; 
+    padding: 30px;
+}
+
+form input,
+form select,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px; 
+}
+
+form button {
+  background: var(--secondary);
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #1e7e34; 
+}
+/* === Styling Form Pemesanan === */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+form input,
+form select,
+form textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+
+form button {
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: var(--secondary);
+}
+/* --- Styling FAQ  --- */
+.content details {
+    max-width: 800px; 
+    margin: 15px auto; 
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    background: var(--card-bg);
+    transition: 0.3s;
+    overflow: hidden; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.content details:hover {
+    border-color: var(--primary);
+}
+
+.content details summary {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 18px 25px;
+    cursor: pointer;
+    outline: none; 
+    color: var(--primary); 
+    list-style: none; 
+    position: relative;
+}
+
+
+.content details summary::before {
+    content: '▶';
+    position: absolute;
+    left: 8px;
+    font-size: 0.8rem;
+    transition: transform 0.2s;
+    color: var(--secondary);
+}
+
+
+.content details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+.content details p {
+    padding: 15px 25px 20px 25px;
+    margin-top: -5px; 
+    border-top: 1px solid #e9ecef;
+    background: var(--light-bg);
+    color: var(--text-color);
+}
+
+/* --- FAQ di Dark Mode --- */
+body.dark-mode .content details {
+    background: #343a40;
+    border-color: #495057;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .content details p {
+    background: #212529;
+    border-top-color: #495057;
+    color: #ced4da;
+}
+/* Form di dark mode */
+body.dark-mode form {
+  background: #1f2937;
+  color: #f9fafb;
+}
+/* === footer selalu di bawah === */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+}
+/* === Styling Halaman Promo  === */
+
+.promo-banner {
+    background: linear-gradient(135deg, var(--secondary), var(--primary)); 
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+}
+
+.promo-banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.promo-banner p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Container untuk kartu promo */
+.promo-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+/* Desain Kartu Promo */
+.promo-card {
+  background: var(--card-bg);
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  width: 200px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.promo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.promo-card img {
+  width: 100%;
+  height: 200px; 
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.promo-card:hover img {
+    transform: scale(1.05); 
+}
+
+.promo-card .card-body {
+  padding: 20px;
+}
+
+.promo-card h3 {
+  color: var(--primary); 
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.promo-card .discount {
+    font-size: 1rem;
+    color: var(--secondary); 
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.promo-card p {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Tombol Detail/Beli */
+.promo-card .btn-detail {
+  display: block;
+  background: var(--secondary); 
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.promo-card .btn-detail:hover {
+  background: var(--primary); 
+}
+
+/* Dark Mode untuk Promo */
+body.dark-mode .promo-banner {
+    background: linear-gradient(135deg, #7c0a0a, #111827); 
+}
+body.dark-mode .promo-card {
+  background: #1f2937;
+  box-shadow: 0 6px 14px rgba(255, 255, 255, 0.05);
+}
+body.dark-mode .promo-card h3 {
+  color: #60a5fa; 
+}
+body.dark-mode .promo-card .discount {
+  color: #ffeb3b; 
+}
+body.dark-mode .promo-card p {
+  color: #d1d5db;
+}
+body.dark-mode .promo-card .btn-detail {
+  background: var(--primary);
+}
+body.dark-mode .promo-card .btn-detail:hover {
+  background: var(--secondary);
+}
+

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promo Jersey - JerseyZone</title>
+  <link rel="stylesheet" href="style4.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script type="text/JavaScript" src="JS/Atur1.js"></script>
+
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>⚽ JerseyZone</h1>
+    <p class="subtitle">Promo Spesial Akhir Tahun!</p>
+    <nav class="navbar">
+      <ul>
+        <li><a href="Flexbox.html">Beranda</a></li>
+        <li><a href="Gallery.html">Galeri</a></li>
+        <li><a href="Form.html">Pesan</a></li>
+        <li><a href="FAQ.html">FAQ</a></li>
+        <li><a href="Promo.html" class="active">Promo</a></li> 
+      </ul>
+      <button id="mode-toggle" onclick="toggleMode()">🌓 Ganti Mode</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    
+    <div class="promo-banner">
+        <h1>DISKON AKHIR TAHUN HINGGA 50%!</h1>
+        <p>Jangan sampai kehabisan jersey incaranmu dengan harga terbaik 🎉</p>
+    </div>
+
+    <h2>Jersey Pilihan Promo</h2>
+
+    <section class="promo-container">
+      <div class="promo-card">
+        <img src="gambar/Baju 1.png" alt="Jersey Barcelona">
+        <div class="card-body">
+          <h3>Barcelona home 24/25</h3>
+          <p class="discount">Diskon 20%</p>
+          <p>Jersey home terbaru dengan desain klasik biru-merah, bahan terbaik.</p>
+          <a href="Form.html?product=Barcelona home 24/25" class="btn-detail">Beli langsung</a>
+        </div>
+      </div>
+
+      <div class="promo-card">
+        <img src="gambar/Baju 2.png" alt="Jersey Madrid">
+        <div class="card-body">
+          <h3>Real Madrid home 24/25</h3>
+          <p class="discount">Diskon 50%</p>
+          <p>Harga spesial minggu ini! Putih elegan dengan detail list hitam.</p>
+          <a href="Form.html?product=Real Madrid home 24/25" class="btn-detail">Beli langsung</a>
+        </div>
+      </div>
+
+      <div class="promo-card">
+        <img src="gambar/Baju 3.png" alt="Jersey Arsenal">
+        <div class="card-body">
+          <h3>Arsenal Away 2025</h3>
+          <p class="discount">Diskon 15%</p>
+          <p>Warna merah cerah khas The Gunners, nyaman dipakai harian.</p>
+          <a href="Form.html?product=Arsenal home 24/25" class="btn-detail">Beli langsung</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Designed by Zyda Azka Hafiyan A12.2024.07289
+     <span id="clock"></span>
+    </p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+</body>
+</html>
